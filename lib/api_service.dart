@@ -5,7 +5,7 @@ import 'task.dart';
 class ApiService {
   // Your specific computer's IP address on your Wi-Fi network
   // Update this line in lib/api_service.dart
-static const String baseUrl = 'http://10.210.2.51/ontrack';
+static const String baseUrl = 'http://10.210.3.95/ontrack';
 
   // 1. READ: Fetch all tasks
   Future<List<Task>> fetchTasks() async {
